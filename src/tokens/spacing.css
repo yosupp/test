@@ -122,4 +122,20 @@
   /* Back-compat shadow aliases */
   --shadow-sm: var(--shadow-drop);
   --shadow-md: var(--shadow-drop);
+
+  /* ──────────────────────────────────────────────────────────────
+   * COMPONENT SIZE TOKENS — fixed dimensions outside the 4px grid
+   * ────────────────────────────────────────────────────────────── */
+
+  /* Mobile frame — iPhone 16 viewport width */
+  --frame-mobile: 393px;
+
+  /* BannerImage — Figma component fixed dimensions */
+  --size-banner-image-w: 98px;
+  --size-banner-image-h: 55px;
+
+  /* HomeIndicator — iOS system constants */
+  --size-home-indicator-h: 21px;
+  --size-home-indicator-pill-w: 139px;
+  --size-home-indicator-pill-h: 5px;
 }

@@ -16,7 +16,7 @@
 .item.active {
   width: 72px;
   gap: 0;
-  background: var(--primitive-black-alpha-10);
+  background: var(--color-bg-tab-active);
 }
 
 .iconWrap {

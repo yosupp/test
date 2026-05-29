@@ -84,6 +84,9 @@
   /* Thumbnail default background — neutral subtle fill */
   --color-bg-thumbnail-default: var(--primitive-black-alpha-10);
 
+  /* Tab bar active item background */
+  --color-bg-tab-active: var(--primitive-black-alpha-10);
+
   /* Border */
   --color-border-default: var(--primitive-yellow-400);
   --color-border-divider: var(--primitive-gray-200);

@@ -1,5 +1,5 @@
 .card {
-  background: var(--color-bg-card-brand);
+  background: var(--color-bg-primary);
   border-radius: var(--radius-lg);
   padding: var(--spacing-8);
   width: 100%;

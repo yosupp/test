@@ -1,7 +1,7 @@
 .bannerImage {
   display: block;
-  width: 98px;
-  height: 55px;
+  width: var(--size-banner-image-w);
+  height: var(--size-banner-image-h);
   border-radius: var(--radius-md);
   overflow: hidden;
   flex-shrink: 0;
